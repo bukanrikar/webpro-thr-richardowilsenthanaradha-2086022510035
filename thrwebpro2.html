@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Web Programming</title>
+  </head>
+
+  <body bgcolor="#ccc">
+    <br />
+
+    <table
+      border="1"
+      align="center"
+      width="600"
+      bgcolor="white"
+      cellpadding="10"
+    >
+      <tr bgcolor="blue">
+        <td align="center">
+          <font color="white"><b>FORM PENDAFTARAN OSIS</b></font>
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <form action="contact.php" method="POST">
+            <table width="100%" cellpadding="8">
+              <tr>
+                <td width="200">Nama Lengkap</td>
+                <td><input type="text" placeholder="Nama Lengkap" /></td>
+              </tr>
+
+              <tr>
+                <td>Nama Panggilan</td>
+                <td><input type="text" placeholder="Nama Panggilan" /></td>
+              </tr>
+
+              <tr>
+                <td>Tempat Tanggal Lahir</td>
+                <td><input type="text" placeholder="dd/mm/yyyy" /></td>
+              </tr>
+
+              <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                  Laki-Laki <input type="radio" name="jk" /> Perempuan
+                  <input type="radio" name="jk" />
+                </td>
+              </tr>
+
+              <tr>
+                <td>Nomor Telepon</td>
+                <td><input type="text" placeholder="Telepon" /></td>
+              </tr>
+
+              <tr>
+                <td>Jurusan</td>
+                <td>
+                  IPA <input type="radio" name="jurusan" /> IPS
+                  <input type="radio" name="jurusan" /> BAHASA
+                  <input type="radio" name="jurusan" />
+                </td>
+              </tr>
+
+              <tr>
+                <td>Agama</td>
+                <td>
+                  <select>
+                    <option>Islam</option>
+                    <option>Kristen</option>
+                    <option>Hindu</option>
+                    <option>Buddha</option>
+                    <option>Katolik</option>
+                  </select>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Hobi</td>
+                <td>
+                  Membaca Buku <input type="checkbox" /> Menulis
+                  <input type="checkbox" /> dll <input type="checkbox" />
+                </td>
+              </tr>
+
+              <tr>
+                <td>Alasan/Motivasi</td>
+                <td><textarea rows="5" cols="40"></textarea></td>
+              </tr>
+
+              <tr>
+                <td>Foto 3X4</td>
+                <td><input type="file" /></td>
+              </tr>
+
+              <tr>
+                <td colspan="2" align="center">
+                  <input type="submit" value="Daftar" />
+                  <input type="reset" value="Reset" />
+                </td>
+              </tr>
+            </table>
+          </form>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
